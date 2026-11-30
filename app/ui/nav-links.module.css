@@ -1,0 +1,37 @@
+.links {
+  display: grid;
+  gap: 6px;
+  margin-top: 36px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 13px;
+  border-radius: 11px;
+  color: #70828d;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .16s, color .16s;
+}
+
+.link:hover {
+  color: #236f68;
+  background: #f1f7f5;
+}
+
+.active {
+  color: #176c63;
+  background: #e9f5f1;
+}
+
+.icon {
+  width: 19px;
+  color: #91a4a9;
+  font-size: 15px;
+  text-align: center;
+}
+
+.active .icon { color: #23867a; }

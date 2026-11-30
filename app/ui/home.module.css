@@ -1,0 +1,49 @@
+.sectionLabel {
+  margin-bottom: 7px;
+  color: #96a4ad;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.sectionTitle {
+  margin: 0;
+  color: #172a3a;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.statusBadge::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.activeStatus {
+  color: #287e73;
+  background: #e8f6f1;
+}
+
+.pendingStatus {
+  color: #9a6b27;
+  background: #fbf2df;
+}
+
+.inactiveStatus {
+  color: #78858d;
+  background: #eff2f4;
+}

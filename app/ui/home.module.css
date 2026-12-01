@@ -1,49 +1,206 @@
-.sectionLabel {
-  margin-bottom: 7px;
-  color: #96a4ad;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
+.home {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  padding: 24px;
+  background: #fff;
 }
 
-.sectionTitle {
-  margin: 0;
-  color: #172a3a;
-  font-size: 19px;
-  font-weight: 600;
-  letter-spacing: -0.5px;
+.brandBanner {
+  display: flex;
+  height: 80px;
+  flex: 0 0 auto;
+  align-items: flex-end;
+  padding: 16px;
+  border-radius: 8px;
+  background: #0875e1;
 }
 
-.statusBadge {
+.brand {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 5px 9px;
-  border-radius: 999px;
-  font-size: 10px;
+  gap: 8px;
+  color: #fff;
+  font-size: 30px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.brandIcon {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  padding: 40px 24px;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.introText {
+  margin: 0;
+  color: #1f2937;
+  font-size: 22px;
+  line-height: 1.55;
+}
+
+.introText strong {
+  font-weight: 700;
+}
+
+.courseLink {
+  color: #0875e1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.primaryAction {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 20px;
+  padding: 0 22px;
+  border-radius: 8px;
+  color: #fff;
+  background: #0875e1;
+  font-size: 15px;
   font-weight: 600;
-  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 160ms ease;
 }
 
-.statusBadge::before {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
-  content: "";
+.primaryAction:hover {
+  background: #3291ff;
 }
 
-.activeStatus {
-  color: #287e73;
-  background: #e8f6f1;
+.primaryAction span {
+  font-size: 21px;
+  line-height: 1;
 }
 
-.pendingStatus {
-  color: #9a6b27;
-  background: #fbf2df;
+.secondaryAction {
+  color: #536273;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
 }
 
-.inactiveStatus {
-  color: #78858d;
-  background: #eff2f4;
+.secondaryAction:hover {
+  color: #0875e1;
+}
+
+.preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.desktopImage,
+.mobileImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.desktopImage {
+  display: none;
+}
+
+.mobileImage {
+  max-width: 420px;
+}
+
+@media (min-width: 768px) {
+  .brandBanner {
+    height: 208px;
+    padding: 16px;
+  }
+
+  .brand {
+    font-size: 44px;
+  }
+
+  .brandIcon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .content {
+    flex-direction: row;
+  }
+
+  .intro {
+    width: 40%;
+    padding: 40px 48px;
+  }
+
+  .introText {
+    font-size: clamp(24px, 2.3vw, 32px);
+    line-height: 1.45;
+  }
+
+  .preview {
+    width: 60%;
+    padding: 40px;
+  }
+
+  .desktopImage {
+    display: block;
+  }
+
+  .mobileImage {
+    display: none;
+  }
+}
+
+@media (min-width: 1100px) {
+  .intro {
+    padding-right: 72px;
+    padding-left: 72px;
+  }
+
+  .preview {
+    padding-right: 88px;
+    padding-left: 88px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    padding: 14px;
+  }
+
+  .intro {
+    gap: 18px;
+    padding: 30px 22px;
+  }
+
+  .introText {
+    font-size: 20px;
+  }
+
+  .preview {
+    padding: 14px 8px 24px;
+  }
 }

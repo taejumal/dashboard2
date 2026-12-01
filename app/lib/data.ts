@@ -24,7 +24,7 @@ type InvoiceWithCustomer = Invoice & Pick<Customer, "name" | "email" | "initial"
   dateLabel: string;
 };
 
-const databaseUrl = process.env.POSTGRES_URL;
+const databaseUrl = process.env.POSTGRES_URL ?? process.env.DATABASE_URL ?? process.env.STORAGE_URL;
 const sql = databaseUrl ? postgres(databaseUrl, { ssl: "require", max: 1 }) : null;
 
 // Placeholder data keeps the UI usable before a database is connected.

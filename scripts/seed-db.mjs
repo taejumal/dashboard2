@@ -1,8 +1,8 @@
 import postgres from "postgres";
 
-const databaseUrl = process.env.POSTGRES_URL;
+const databaseUrl = process.env.POSTGRES_URL ?? process.env.DATABASE_URL ?? process.env.STORAGE_URL;
 if (!databaseUrl) {
-  throw new Error("POSTGRES_URL is missing. Add your database connection string to .env.local first.");
+  throw new Error("POSTGRES_URL or DATABASE_URL is missing. Add your database connection string to .env.local first.");
 }
 
 const sql = postgres(databaseUrl, { ssl: "require", max: 1 });
